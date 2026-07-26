@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Claude.ai 中文界面",
+  "version": "0.0.1",
+  "description": "将 Claude.ai 的常见英文界面本地替换为简体中文。",
+  "permissions": ["storage"],
+  "host_permissions": ["https://claude.ai/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Claude.ai 中文界面",
+    "default_popup": "popup.html"
+  }
+}

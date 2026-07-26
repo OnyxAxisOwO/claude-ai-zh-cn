@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; font-family: "Microsoft YaHei", system-ui, sans-serif; }
+body { width: 300px; margin: 0; color: #242424; background: #fffdf9; }
+main { padding: 18px; }
+h1 { margin: 0 0 10px; font-size: 17px; }
+p { margin: 0 0 16px; color: #5a5752; font-size: 13px; line-height: 1.5; }
+.switch-row { display: flex; align-items: center; justify-content: space-between; margin: 16px 0; font-size: 14px; }
+input { width: 18px; height: 18px; accent-color: #d97706; }
+button { width: 100%; padding: 9px 12px; border: 0; border-radius: 8px; color: #fff; background: #b45309; cursor: pointer; font: inherit; }
+button:hover { background: #92400e; }
+.status { min-height: 20px; margin: 12px 0 0; font-size: 12px; }
+@media (prefers-color-scheme: dark) { body { color: #f5f2ed; background: #272522; } p, .status { color: #c9c3ba; } }

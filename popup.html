@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="popup.css">
+    <title>Claude.ai 中文界面</title>
+  </head>
+  <body>
+    <main>
+      <h1>Claude.ai 中文界面</h1>
+      <p>仅替换 Claude.ai 的常见界面文案，不翻译对话内容。</p>
+      <label class="switch-row" for="enabled">
+        <span>启用汉化</span>
+        <input id="enabled" type="checkbox" role="switch">
+      </label>
+      <button id="refresh" type="button">立即刷新当前页面</button>
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
